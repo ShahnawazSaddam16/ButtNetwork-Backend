@@ -30,6 +30,11 @@
     "content": "Butt Networks can be reached via WhatsApp at +92 300 4907243, by email at buttnetworksofficial@gmail.com, or on Instagram at instagram.com/buttnetworks. The contact page is available at buttnetworks.com/contact."
   },
   {
+    "id": "founder-education",
+    "category": "company",
+    "content": "Shahnawaz Saddam Butt completed his Matriculation with 1068 out of 1200 marks, and is currently studying ICS (Intermediate in Computer Science) at Crescent."
+  },
+  {
     "id": "project-resume-ai",
     "category": "projects",
     "content": "Resume-AI is an AI-powered resume builder built with Next.js and Tailwind CSS, featuring Groq-based AI generation, Stripe payments, and a fully responsive UI. It was built by Shahnawaz Saddam Butt as Full Stack Developer, live at resume-ai.buttnetworks.com."
@@ -37,7 +42,12 @@
   {
     "id": "project-valuemax",
     "category": "projects",
-    "content": "Value Max is a client project: a modern grocery store landing page built with Next.js and Tailwind CSS, featuring a clean interface, responsive layouts, promotional sections, and an optimized shopping experience, live at valuemax.com.pk."
+    "content": "Value Max is a client project: a modern grocery store landing page built with Next.js and Tailwind CSS, featuring a clean interface, responsive layouts, promotional sections, and an optimized shopping experience, live at valuemax.com.pk. Value Max is owned by Aamir Islam."
+  },
+  {
+    "id": "project-portfolio",
+    "category": "projects",
+    "content": "Portfolio Website is a sleek, modern personal portfolio site built with Next.js and Tailwind CSS, featuring dark mode, a contact form, lazy-loaded media, and smooth micro-interactions. Shahnawaz Saddam Butt worked as Frontend Developer, tailoring the design to the client's personal brand, live at zeeshanhaider.xyz."
   },
   {
     "id": "project-fitpath",
@@ -50,8 +60,13 @@
     "content": "URL Shortener is a full-stack SaaS platform built with Next.js, Tailwind CSS, Node.js, Express, MongoDB, and Stripe, offering plan-based access and link analytics for developers and businesses needing branded short links at scale, live at url-shortener.buttnetworks.com."
   },
   {
-    "id": "project-spotify-clone",
+    "id": "project-learncode",
     "category": "projects",
-    "content": "Spotify-Clone is a full-stack music streaming app built with React Native and NativeWind, featuring music streaming, playlist management, and a real-time audio player replicating the core Spotify experience."
+    "content": "LearnCode is a full-stack, project-based online programming learning platform built with Next.js, Tailwind CSS, Node.js, Express, MongoDB, and Stripe. It features an interactive in-browser code editor with multi-language execution (JavaScript, Python, SQL, C, HTML/CSS, React) and Stripe-powered course purchases, live at learncode.buttnetworks.com."
+  },
+  {
+    "id": "project-reelo",
+    "category": "projects",
+    "content": "Reelo is a full-stack social media app built with React Native, NativeWind, Socket, Node.js, Express, MongoDB, and Cloudinary, letting users share posts and stories, follow other users, and interact through likes, comments, and real-time notifications."
   }
 ]
