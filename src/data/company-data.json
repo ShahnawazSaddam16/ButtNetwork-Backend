@@ -68,5 +68,50 @@
     "id": "project-reelo",
     "category": "projects",
     "content": "Reelo is a full-stack social media app built with React Native, NativeWind, Socket, Node.js, Express, MongoDB, and Cloudinary, letting users share posts and stories, follow other users, and interact through likes, comments, and real-time notifications."
+  },
+  {
+    "id": "innovation-ai-overview",
+    "category": "innovation-ai",
+    "content": "Innovation AI is a public, online hackathon hosted by Butt Networks on Devpost, with the tagline Innovate. Build. Ship with AI. Over a one-week build window, participants turn ideas into working AI-powered products such as a smart assistant, an automation tool, or an original application that solves a practical problem. Builders may work in any domain, including health, education, productivity, business, or everyday life. Any programming language, framework, or AI model is permitted, and both solo builders and teams are welcome. The core challenge is to build a working app, tool, or product where artificial intelligence sits at the core of the solution, not as a superficial add-on, and delivers real utility to users. The hackathon portal is innovation-ai.devpost.com."
+  },
+  {
+    "id": "innovation-ai-eligibility",
+    "category": "innovation-ai",
+    "content": "Innovation AI is open to builders aged 13 and older worldwide across all skill levels, and it is beginner friendly. The format is online and public. Participants have full technical freedom to use any stack, API, or open-source AI model across web or mobile. Every complete submission earns a Certificate of Participation and judge feedback."
+  },
+  {
+    "id": "innovation-ai-schedule",
+    "category": "innovation-ai",
+    "content": "All Innovation AI deadlines are in Pakistan Standard Time (PKT / GMT+5). Submissions open on January 15, 2027 at 9:00 PM PKT and close on January 22, 2027 at 9:00 PM PKT. The judging period runs from January 23, 2027 at 9:00 PM PKT to February 1, 2027 at 9:00 PM PKT. Winners are announced on February 2, 2027 at 9:00 PM PKT."
+  },
+  {
+    "id": "innovation-ai-prizes",
+    "category": "innovation-ai",
+    "content": "Six winning projects in Innovation AI receive official digital certificates from Butt Networks. Overall winners are 1st Place with the Certificate of Excellence for the best overall project, 2nd Place with the Certificate of Achievement for the runner-up, and 3rd Place with the Certificate of Merit for the second runner-up. Special category awards are Best Use of AI for the smartest and most effective AI integration, Most Creative Idea for the most original and imaginative concept, and Best Real-World Impact for the most meaningful practical solution. Every team that submits a complete, valid project also receives a Certificate of Participation."
+  },
+  {
+    "id": "innovation-ai-submission",
+    "category": "innovation-ai",
+    "content": "To participate in Innovation AI, join the hackathon on innovation-ai.devpost.com, build the project during the event window, and submit all eight required components before January 22, 2027 at 9:00 PM PKT. The components are: 1) Project Name and Tagline, a concise title and one-line summary; 2) Project Description covering the problem addressed, target audience, and build approach; 3) Working Project, a live demo link or downloadable build judges can test; 4) Demo Video of 3 minutes maximum, a public YouTube or Vimeo walkthrough showing the problem, live product, and build; 5) Public Code Repository on GitHub or similar with a README explaining how to run it; 6) How You Used AI, covering the models, APIs, or tools used and the specific role AI plays; 7) Tech Stack, listing languages, frameworks, databases, and services; 8) Screenshots, at least two clear images of the working application."
+  },
+  {
+    "id": "innovation-ai-rules",
+    "category": "innovation-ai",
+    "content": "Innovation AI fair-play standards require that all code is original work created during the hackathon period. Open-source libraries, datasets, and AI models are allowed with proper attribution. Projects must uphold responsible AI practices, with no deception, harassment, discrimination, or misinformation."
+  },
+  {
+    "id": "innovation-ai-judging",
+    "category": "innovation-ai",
+    "content": "Innovation AI projects are judged on five criteria. Innovation and Creativity covers the originality of the concept and whether the solution takes a fresh approach. Use of AI covers how central and effective AI is to the product, and decorative AI add-ons score lower. Technical Execution covers working prototype reliability, clean code quality, sensible architecture, and a stable demo. Real-World Impact covers a clear target user, practical usefulness, and potential for adoption beyond the hackathon. Project Explanation covers the clarity of the demo video, written description, README documentation, and screenshots."
+  },
+  {
+    "id": "innovation-ai-team",
+    "category": "innovation-ai",
+    "content": "Innovation AI is led by an organizing team overseeing event operations, judging, and community outreach. Shahnawaz Saddam Butt is the President and a Hackathon Judge; he is the Founder and CEO of Butt Networks. Wahb Amir is the Vice President; he is a Full-Stack Engineer and AI Developer. M. Subhan Khan is the Secretary General and a Judge on the official judging panel. Fatima Imran is the Media Director, leading media direction, communications, and public outreach for the hackathon and its participant community."
+  },
+  {
+    "id": "innovation-ai-contact",
+    "category": "innovation-ai",
+    "content": "For Innovation AI, the hackathon portal is https://innovation-ai.devpost.com/ and the host organization website is https://buttnetworks.com/. Questions can be sent to buttnetworksofficial@gmail.com, by phone or WhatsApp at +92 300 4907243, or on social media at @buttnetworks. Participants can also ask questions in the Devpost Discussions tab."
   }
 ]
